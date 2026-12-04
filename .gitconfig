@@ -1,0 +1,6 @@
+[user]
+	name = Karolina Ivanov
+	email = karolinai47@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
